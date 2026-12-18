@@ -1,0 +1,11 @@
+Sr. No.	Definition of Done Checklist	Completed
+1	Requirements Completed: All requirements and acceptance criteria of the user story are fulfilled.	☐
+2	Code Development: All required coding and development tasks are completed.	☐
+3	Code Review: The code is reviewed and approved by another team member.	☐
+4	Unit Testing: Unit tests are performed, and all test cases pass successfully.	☐
+5	Integration Testing: The new functionality works correctly with other system components.	☐
+6	Bug Fixing: All critical and major defects identified during testing are fixed.	☐
+7	Documentation: Necessary technical and user documentation is updated.	☐
+8	Acceptance Testing: The Product Owner verifies that the user story meets the acceptance criteria.	☐
+9	Deployment: The functionality is successfully deployed to the required testing or production environment, as applicable.	☐
+10	Final Approval: The Product Owner or responsible team approves the user story as complete.	☐
