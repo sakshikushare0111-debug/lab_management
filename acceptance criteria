@@ -1,0 +1,40 @@
+1. User Story: User Registration
+
+User Story: As a new user, I want to register for an account so that I can access the application.
+
+    Given I am on the registration page, When I enter valid details and click the Register button, Then my account should be created successfully.
+    Given I am registering with an already existing email address, When I submit the registration form, Then the system should display an error message.
+    Given I leave mandatory fields empty, When I submit the registration form, Then the system should display validation messages.
+
+2. User Story: User Login
+
+User Story: As a registered user, I want to log in so that I can access my account.
+
+    Given I have a registered account, When I enter valid login credentials, Then I should be redirected to the home page.
+    Given I enter an incorrect password, When I click the Login button, Then the system should display an invalid credentials message.
+    Given I leave the username or password field empty, When I click Login, Then the system should ask me to enter the required details.
+
+3. User Story: Forgot Password
+
+User Story: As a user, I want to reset my forgotten password so that I can regain access to my account.
+
+    Given I am on the login page, When I click the Forgot Password link, Then I should be redirected to the password reset page.
+    Given I enter my registered email address, When I submit the request, Then the system should send a password reset link to my email.
+    Given I use a valid password reset link, When I enter and confirm a new password, Then my password should be updated successfully.
+
+4. User Story: Search Products
+
+User Story: As a user, I want to search for products so that I can easily find the items I need.
+
+    Given I am on the product page, When I enter a valid product name in the search bar, Then the system should display matching products.
+    Given I enter a product name that does not exist, When I perform the search, Then the system should display a No Products Found message.
+    Given I enter a partial product name, When I click the Search button, Then the system should display products matching the entered keyword.
+
+5. User Story: Add Product to Cart
+
+User Story: As a user, I want to add products to my shopping cart so that I can purchase them later.
+
+    Given I am viewing a product, When I click the Add to Cart button, Then the product should be added to my shopping cart.
+    Given a product is already in my cart, When I add the same product again, Then the cart quantity should be updated.
+    Given I successfully add a product to my cart, When I view the cart, Then the product name, price, and quantity should be displayed correctly.
+
